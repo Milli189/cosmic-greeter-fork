@@ -529,6 +529,7 @@ impl App {
                         power_icon.clone(),
                         widget::text(format!("{:.0}%", power_percent)),
                     ]
+                    .spacing(4.0)
                     .align_y(Alignment::Center),
                 );
             }
